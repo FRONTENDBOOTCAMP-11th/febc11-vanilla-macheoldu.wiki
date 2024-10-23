@@ -6,7 +6,7 @@ Front-End BootCamp 11기 브런치사장님은마철두 조의 Wiki에 오신걸
 |글쓰기 + 시작하기|내 서랍|홈|발견|상세페이지 + 작가 홈|
 
 ## 참고 자료
-# [3조 노션 페이지](https://www.notion.so/3-b49056a311e44a07b95ebbe98b8ae024)
+### [3조 노션 페이지](https://www.notion.so/3-b49056a311e44a07b95ebbe98b8ae024)
 
 ## 데일리 스크럼
 ### 2024.10.15일
